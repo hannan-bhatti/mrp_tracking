@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Add Cylinder field to Contact (res.partner) form view -->
+    <record id="view_partner_form_cylinder" model="ir.ui.view">
+        <field name="name">res.partner.form.cylinder</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <!-- Place Cylinder field in the Sales & Purchase tab, after the company field -->
+            <xpath expr="//field[@name='ref']" position="after">
+                <field name="cylinder_id"
+                       string="Cylinder"
+                       domain="[('is_cylinder', '=', True)]"
+                       options="{'no_create': True}"
+                       help="Default cylinder for this customer. Will be auto-assigned on Manufacturing Orders created from Sales Orders for this customer."/>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>
