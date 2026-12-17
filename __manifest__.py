@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 
 {
-    "name": "ESL MRP Tracking",
+    "name": "Manufacturing Customer Tracking",
     "version": "19.0.1.0.0",
     "summary": "Customer Tracking in Bills of Materials and Manufacturing Orders",
     "description": """
-ESL MRP Tracking
+Manufacturing Customer Tracking
 
 This module extends the Manufacturing application by introducing
 customer tracking throughout the manufacturing process.
@@ -17,8 +17,8 @@ Key Features:
 - Improve traceability of customer-specific manufacturing operations.
 """,
     "category": "Manufacturing",
-    "author": "Ebitda Solutions LLP",
-    "website": "https://www.ebitdasolutions.com",
+    "author": "Azentra Consulting",
+    "website": "https://azentraconsulting.vercel.app",
     "license": "LGPL-3",
 
     "depends": [
